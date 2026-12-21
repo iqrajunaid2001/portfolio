@@ -24,20 +24,21 @@
 
   // CV assistant: keyword matching only. First matching entry wins.
   const answers = [
-    [/sql|database|postgres|\bdata\b/i, 'Yes, databases are a core skill: MySQL, PostgreSQL and SQL Server with T-SQL. I used MySQL at both i2c and Stewart, and was a teaching assistant for database management.'],
-    [/\bai\b|claude|cursor|copilot|assisted/i, 'I use AI-assisted development tools: Claude, Cursor and GitHub Copilot.'],
-    [/machine learning|data science|python/i, 'I know Python, and hold certificates in Introduction to Data Science with Python and Programming for Everybody with Python. My professional work so far has been in back-end engineering.'],
-    [/c#|\.net|stewart|intern/i, 'I worked with C#, .NET, Entity Framework and ADO.NET as a Software Engineer Intern at Stewart Pakistan, June to September 2022, on both front-end and back-end tasks.'],
+    [/resume|\bcv\b|download/i, 'You can download my resume as a PDF from the button at the top of the page or in the contact section.'],
     [/github(?! copilot)|gmail/i, 'My GitHub is github.com/iqrajunaid2001, and my email is iqrajunaid.dev@gmail.com.'],
-    [/test|debug|quality/i, 'I test and debug APIs and web services for reliability, security and performance, and TestNG is part of my toolkit.'],
-    [/fintech|i2c|java\b|api|back.?end|experience|work|job/i, 'I was a Software Engineer at i2c Pakistan from August 2023 to March 2026. I built APIs and RESTful web services in Java for fintech, along with web applications, and tested them for reliability and security.'],
-    [/javascript|html|css|front|web/i, 'I build web applications with JavaScript, HTML and CSS, though the back end is my main focus.'],
-    [/stud|degree|education|universit|gpa|scholar|teach/i, 'I have a BS in Software Engineering from PUCIT, 2019 to 2023, with a CGPA of 3.85 out of 4.0. I also earned a merit scholarship and worked as a teaching assistant.'],
+    [/sql|database|postgres|\bdata\b(?! science)/i, 'I write and tune SQL, and work with MySQL and PostgreSQL: relational schema design, joins, indexing and stored procedures.'],
+    [/\bai\b|claude|cursor|copilot|assisted/i, 'I use AI coding tools: Claude, Cursor and GitHub Copilot.'],
+    [/machine learning|data science|python/i, 'I know Python, and hold certificates in Introduction to Data Science with Python and Programming for Everybody with Python. My professional work so far has been in Java backend engineering.'],
+    [/c#|\.net|stewart|intern/i, 'As a Software Engineering Intern at Stewart Pakistan, June to September 2022, I built features in C# and .NET, wrote SQL queries and tested features before handover.'],
+    [/test|debug|quality|\bqa\b/i, 'I cover backend logic with automated tests in TestNG. I also do unit and integration testing, test data preparation and defect triage.'],
+    [/fintech|payment|card|transaction|i2c|java\b|\bapis?\b|back.?end|experience|work|job/i, 'I spent August 2023 to March 2026 at i2c, promoted from Associate to Software Engineer within six months. I built and maintained Java backend services and REST integrations for card issuing and payment processing.'],
+    [/agile|scrum|jira|\bgit\b/i, 'I use Git and Jira, and work in Agile and Scrum teams.'],
+    [/stud|degree|education|universit|gpa|scholar|teach/i, 'I have a BS in Software Engineering from PUCIT, 2019 to 2023, with a CGPA of 3.85 out of 4.00 and a merit scholarship. I also worked as a teaching assistant across four courses.'],
     [/certif|course/i, 'My certifications are Introduction to Data Science with Python, Programming for Everybody with Python, and C for Everyone.'],
-    [/skill|stack|tech|language|tool/i, 'Java, Python, C# and JavaScript; REST APIs, web services and .NET; MySQL, PostgreSQL and SQL Server; plus TestNG, Git, and AI-assisted development with Claude, Cursor and GitHub Copilot.'],
-    [/contact|github|gmail|email|phone|number|call|hire|reach|linkedin|availab|where|locat|based|lahore/i, 'I am based in Lahore, Pakistan. Email iqrajunaid.dev@gmail.com, call +92 309 4125771, or find me at linkedin.com/in/iqrajunaid and github.com/iqrajunaid2001.']
+    [/skill|stack|tech|language|tool|javascript/i, 'Java, Python, JavaScript, SQL, C# and .NET; REST APIs; MySQL and PostgreSQL; TestNG, Git and Jira; plus Claude, Cursor and GitHub Copilot.'],
+    [/contact|email|phone|number|call|hire|reach|linkedin|availab|where|locat|based|lahore/i, 'I am based in Lahore, Pakistan. Email iqrajunaid.dev@gmail.com, call +92 309 4125771, or find me at linkedin.com/in/iqrajunaid and github.com/iqrajunaid2001.']
   ];
-  const fallback = 'My CV doesn’t cover that one. Try asking about Java, databases, testing or education, or email me at iqrajunaid.dev@gmail.com.';
+  const fallback = 'I don’t have an answer for that one. Try asking about Java, payments, databases, testing or education, or email me at iqrajunaid.dev@gmail.com.';
   const log = document.getElementById('log');
   const say = (text, who) => {
     const p = document.createElement('p');
