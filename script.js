@@ -24,6 +24,7 @@
 
   // CV assistant: keyword matching only. First matching entry wins.
   const answers = [
+    [/spring/i, 'Yes, Spring Boot is part of my backend stack, alongside Core Java and REST APIs.'],
     [/resume|\bcv\b|download/i, 'You can download my resume as a PDF from the button at the top of the page or in the contact section.'],
     [/github(?! copilot)|gmail/i, 'My GitHub is github.com/iqrajunaid2001, and my email is iqrajunaid.dev@gmail.com.'],
     [/sql|database|postgres|\bdata\b(?! science)/i, 'I write and tune SQL, and work with MySQL and PostgreSQL: relational schema design, joins, indexing and stored procedures.'],
@@ -35,7 +36,7 @@
     [/agile|scrum|jira|\bgit\b/i, 'I use Git and Jira, and work in Agile and Scrum teams.'],
     [/stud|degree|education|universit|gpa|scholar|teach/i, 'I have a BS in Software Engineering from PUCIT, 2019 to 2023, with a CGPA of 3.85 out of 4.00 and a merit scholarship. I also worked as a teaching assistant across four courses.'],
     [/certif|course/i, 'My certifications are Introduction to Data Science with Python, Programming for Everybody with Python, and C for Everyone.'],
-    [/skill|stack|tech|language|tool|javascript/i, 'Java, Python, JavaScript, SQL, C# and .NET; REST APIs; MySQL and PostgreSQL; TestNG, Git and Jira; plus Claude, Cursor and GitHub Copilot.'],
+    [/skill|stack|tech|language|tool|javascript/i, 'Java, Python, JavaScript, SQL, C# and .NET; Spring Boot and REST APIs; MySQL and PostgreSQL; TestNG, Git and Jira; plus Claude, Cursor and GitHub Copilot.'],
     [/contact|email|phone|number|call|hire|reach|linkedin|availab|where|locat|based|lahore/i, 'I am based in Lahore, Pakistan. Email iqrajunaid.dev@gmail.com, call +92 309 4125771, or find me at linkedin.com/in/iqrajunaid and github.com/iqrajunaid2001.']
   ];
   const fallback = 'I don’t have an answer for that one. Try asking about Java, payments, databases, testing or education, or email me at iqrajunaid.dev@gmail.com.';
