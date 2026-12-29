@@ -24,19 +24,21 @@
 
   // CV assistant: keyword matching only. First matching entry wins.
   const answers = [
-    [/spring/i, 'Yes, Spring Boot is part of my backend stack, alongside Core Java and REST APIs.'],
+    [/spring|micro.?services?/i, 'My backend stack is Java 21 and Spring Boot, with microservices architecture and REST APIs.'],
+    [/\baws\b|\bs3\b|lambda|cloud|devops|ci\s*\/?\s*cd|github actions|pipeline|deploy|hosting|vercel|railway/i, 'I use AWS infrastructure, including S3 and Lambda, and Vercel and Railway for hosting and deployment. For CI/CD, I use GitHub Actions.'],
+    [/java.?21|java version|version of java/i, 'I work with Java 21.'],
     [/resume|\bcv\b|download/i, 'You can download my resume as a PDF from the button at the top of the page or in the contact section.'],
     [/github(?! copilot)|gmail/i, 'My GitHub is github.com/iqrajunaid2001, and my email is iqrajunaid.dev@gmail.com.'],
-    [/sql|database|postgres|\bdata\b(?! science)/i, 'I write and tune SQL, and work with MySQL and PostgreSQL: relational schema design, joins, indexing and stored procedures.'],
+    [/sql|database|postgres|redis|\bdata\b(?! science)/i, 'I write and tune SQL, and work with MySQL, PostgreSQL, Redis and other NoSQL databases: relational schema design, joins, indexing and stored procedures.'],
     [/\bai\b|claude|cursor|copilot|assisted/i, 'I use AI coding tools: Claude, Cursor and GitHub Copilot.'],
     [/machine learning|data science|python/i, 'I know Python, and hold certificates in Introduction to Data Science with Python and Programming for Everybody with Python. My professional work so far has been in Java backend engineering.'],
     [/c#|\.net|stewart|intern/i, 'As a Software Engineering Intern at Stewart Pakistan, June to September 2022, I built features in C# and .NET, wrote SQL queries and tested features before handover.'],
     [/test|debug|quality|\bqa\b/i, 'I cover backend logic with automated tests in TestNG. I also do unit and integration testing, test data preparation and defect triage.'],
     [/fintech|payment|card|transaction|i2c|java\b|\bapis?\b|back.?end|experience|work|job/i, 'I spent August 2023 to March 2026 at i2c, promoted from Associate to Software Engineer within six months. I built and maintained Java backend services and REST integrations for card issuing and payment processing.'],
-    [/agile|scrum|jira|\bgit\b/i, 'I use Git and Jira, and work in Agile and Scrum teams.'],
+    [/agile|scrum|jira|\bgit\b/i, 'I use Git, GitHub and Jira, and work in Agile and Scrum teams.'],
     [/stud|degree|education|universit|gpa|scholar|teach/i, 'I have a BS in Software Engineering from PUCIT, 2019 to 2023, with a CGPA of 3.85 out of 4.00 and a merit scholarship. I also worked as a teaching assistant across four courses.'],
     [/certif|course/i, 'My certifications are Introduction to Data Science with Python, Programming for Everybody with Python, and C for Everyone.'],
-    [/skill|stack|tech|language|tool|javascript/i, 'Java, Python, JavaScript, SQL, C# and .NET; Spring Boot and REST APIs; MySQL and PostgreSQL; TestNG, Git and Jira; plus Claude, Cursor and GitHub Copilot.'],
+    [/skill|stack|tech|language|tool|javascript|html|css/i, 'Java 21, Python, JavaScript, SQL, HTML, CSS, C# and .NET; Spring Boot, microservices and REST APIs; MySQL, PostgreSQL, NoSQL and Redis; AWS (S3, Lambda), Vercel and Railway; CI/CD with GitHub Actions; TestNG, Git, GitHub and Jira; plus Claude, Cursor and GitHub Copilot.'],
     [/contact|email|phone|number|call|hire|reach|linkedin|availab|where|locat|based|lahore/i, 'I am based in Lahore, Pakistan. Email iqrajunaid.dev@gmail.com, call +92 309 4125771, or find me at linkedin.com/in/iqrajunaid and github.com/iqrajunaid2001.']
   ];
   const fallback = 'I don’t have an answer for that one. Try asking about Java, payments, databases, testing or education, or email me at iqrajunaid.dev@gmail.com.';
