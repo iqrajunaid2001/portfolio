@@ -25,7 +25,7 @@
   // CV assistant: keyword matching only. First matching entry wins.
   const answers = [
     [/spring/i, 'My backend stack is Java 21 and Spring Boot, with REST API design and integration.'],
-    [/\baws\b|\bs3\b|cloud|devops|ci\s*\/?\s*cd|github actions|pipeline|deploy|hosting|vercel|railway/i, 'I use AWS (S3), Vercel and Railway for hosting and deployment, and GitHub Actions for CI/CD.'],
+    [/\baws\b|\bs3\b|cloud|devops|ci\s*\/?\s*cd|github actions|pipeline|deploy|hosting|\becs\b/i, 'I use AWS (S3, CloudFront and ECS) for hosting and deployment, and GitHub Actions for CI/CD.'],
     [/java.?21|java version|version of java/i, 'I work with Java 21.'],
     [/resume|\bcv\b|download/i, 'You can download my resume as a PDF from the button at the top of the page or in the contact section.'],
     [/github(?! copilot)|gmail/i, 'My GitHub is github.com/iqrajunaid2001, and my email is iqrajunaid.dev@gmail.com.'],
@@ -38,7 +38,7 @@
     [/agile|scrum|jira|\bgit\b/i, 'I use Git, GitHub and Jira, and work in Agile and Scrum teams.'],
     [/stud|degree|education|universit|gpa|scholar|teach/i, 'I have a BS in Software Engineering from PUCIT, 2019 to 2023, with a CGPA of 3.85 out of 4.00 and a merit scholarship. I also worked as a teaching assistant across four courses.'],
     [/certif|course/i, 'My certifications are Introduction to Data Science with Python, Programming for Everybody with Python, and C for Everyone.'],
-    [/skill|stack|tech|language|tool|javascript|html|css/i, 'Java 21, Python, JavaScript, SQL, HTML, CSS, C# and .NET; Spring Boot and REST APIs; MySQL and PostgreSQL; AWS (S3), Vercel and Railway; CI/CD with GitHub Actions; TestNG, Git, GitHub and Jira; plus Claude, Cursor and GitHub Copilot.'],
+    [/skill|stack|tech|language|tool|javascript|html|css/i, 'Java 21, Python, JavaScript, SQL, HTML, CSS, C# and .NET; Spring Boot and REST APIs; MySQL and PostgreSQL; AWS (S3, CloudFront and ECS); CI/CD with GitHub Actions; TestNG, Git, GitHub and Jira; plus Claude, Cursor and GitHub Copilot.'],
     [/contact|email|phone|number|call|hire|reach|linkedin|availab|where|locat|based|lahore/i, 'I am based in Lahore, Pakistan. Email iqrajunaid.dev@gmail.com, call +92 309 4125771, or find me at linkedin.com/in/iqrajunaid and github.com/iqrajunaid2001.']
   ];
   const fallback = 'I don’t have an answer for that one. Try asking about Java, payments, databases, testing or education, or email me at iqrajunaid.dev@gmail.com.';
